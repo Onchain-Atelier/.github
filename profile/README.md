@@ -1,10 +1,9 @@
 <div align="center">
   <h1>OnChain Atelier</h1>
   <h3>From Blockchain Research to Digital Products</h3>
-  <p>Digital asset infrastructure · Decentralized identity · Verifiable credentials · Web3 engineering</p>
+  <p>Digital assets · Payment infrastructure · Trading integration · Decentralized identity · Verifiable credentials</p>
   <p>
     <a href="https://onchain-atelier.com/"><strong>Website</strong></a> &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/company/onchain-atelier/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
     <a href="https://x.com/OnchainAtelier"><strong>X</strong></a> &nbsp;·&nbsp;
     <a href="https://t.me/OnchainAtelierSupport"><strong>Telegram</strong></a> &nbsp;·&nbsp;
     <a href="mailto:support@onchain-atelier.com"><strong>Contact</strong></a>
@@ -13,83 +12,97 @@
 
 ---
 
-## Engineering for a More Verifiable Digital World
+## Where Research Meets Engineering
 
-**OnChain Atelier is a research-driven blockchain technology company focused on practical digital products for real-world organizations.**
+**OnChain Atelier is an early-stage, research-driven blockchain technology company exploring practical digital products for businesses and institutions.**
 
-We bring together academic research, blockchain engineering, and modern software development to address problems where trust, ownership, identity, and transaction integrity matter. Our goal is to turn emerging technologies into useful systems that fit existing business workflows—not to introduce blockchain where conventional technology already works well.
+We are building a multidisciplinary product company that combines applied research, blockchain engineering, cryptography, and software architecture. Our focus is on problems where digital ownership, verifiable evidence, transaction integrity, and organizational decisions intersect.
 
-Our approach connects **research, architecture, engineering, and validation** to create a foundation for reliable, scalable digital products.
+We evaluate where blockchain can add meaningful value, where conventional software is better suited, and how the two can work together within existing business workflows.
 
-## Featured Product Concept — VeriDesk
+Our approach connects problem discovery, feasibility research, architecture, engineering, and technical validation. Our current product initiatives are at the concept and R&D stage.
 
-**Verifiable identity. Policy-based eligibility. Accountable access decisions.**
+[About OnChain Atelier](https://onchain-atelier.com/about) · [Research & Engineering](https://onchain-atelier.com/technology)
 
-VeriDesk is a product concept for organizations that need to assess access requests from employees of suppliers, contractors, and other external partners. It brings identity verification, organizational credentials, and customer-defined access policies into a unified review workflow.
+## Featured Planned Project — VeriDesk
 
-The concept focuses on four connected capabilities:
+**Verifiable employment credentials · Token-aware eligibility · Policy-based access**
 
-- **Identity & credential verification:** Assess decentralized identifiers (DIDs), verifiable credentials, issuer trust, and employment or organizational affiliation.
-- **Policy-based eligibility:** Evaluate administrative access requirements, including ERC-20 token-based eligibility where appropriate.
-- **Access review:** Present relevant verification evidence to authorized reviewers so they can make informed approval or rejection decisions.
-- **Auditability:** Maintain traceable records of verification results, policy evaluations, and access decisions.
+VeriDesk is a planned project within our [Decentralized ID](https://onchain-atelier.com/products/decentralized-id) research. It explores how organizations could assess access requests from employees of suppliers, contractors, and other external partners using verifiable employment evidence and customer-defined access policies.
 
-By combining off-chain application workflows with verifiable on-chain evidence, VeriDesk aims to make third-party access management more transparent, consistent, and privacy-conscious.
+The proposed design distinguishes four independent aspects of partner workforce access.
 
-VeriDesk belongs to our broader **Decentralized ID** product initiative.
-
-## Product Ecosystem
-
-Four complementary product concepts form the foundation of our product direction.
-
-| Product | Purpose |
+| Aspect | Proposed approach |
 | :--- | :--- |
-| **Digital Asset Platform** | Asset tokenization, issuance, wallet operations, transfer policies, settlement, and redemption. |
-| **Trading Connect** | Integration of digital asset markets and trading workflows into wallets, fintech products, and existing applications. |
-| **Decentralized ID** | Reusable digital identity, verifiable credentials, privacy-preserving verification, and policy-based access. |
-| **Digital Certificates** | Institutional credential issuance, lifecycle management, and independent verification of authenticity and status. |
+| **Identity & Credentials** | Evaluate verifiable employment credentials, trusted issuers, holder binding, credential validity, expiry, and revocation status. |
+| **Wallet Control** | Where required, establish control over a relevant blockchain wallet through a cryptographic challenge. |
+| **Token-based Entitlement** | Where a policy requires it, separately evaluate a designated ERC-20 token condition using evidence from the applicable network and contract. |
+| **Authorization** | Support the resource owner's decision to approve, hold, or decline an access request, with a traceable record of its supporting evidence. |
 
-[Explore our product concepts](https://onchain-atelier.com/products)
+A token balance is not proof of identity, employment, wallet control, or authorization. The proposed architecture keeps personal information off public ledgers and minimizes disclosure to the evidence needed for a decision. Final authority remains with the organization responsible for the protected resource.
 
-## Solutions & Use Cases
+The research considers evidence freshness, credential status changes, unavailable verification sources, and changes in access policies.
 
-| Area | Application |
+[Read the VeriDesk engineering article](https://onchain-atelier.com/blogs/veridesk-engineering-token-aware-partner-access) · [Data Ownership & Privacy](https://onchain-atelier.com/solutions/data-ownership)
+
+## Product Concepts
+
+Four complementary product concepts define our current research and product direction.
+
+| Product | Proposed scope |
 | :--- | :--- |
-| **Digital Asset Finance** | Connect token issuance, ownership rules, eligibility checks, and asset lifecycle operations. |
-| **Payments & Settlement** | Connect transaction confirmations, payment references, settlement records, and reconciliation. |
-| **Embedded Trading** | Integrate market connectivity and trading workflows into existing digital products. |
-| **Data Ownership & Privacy** | Verify relevant claims while minimizing unnecessary disclosure of personal information. |
-| **Public Sector Services** | Explore interoperable credentials for public services and administrative workflows. |
-| **Certificate Issuance & Verification** | Support trustworthy digital qualifications, professional certifications, and institutional records. |
+| [**Digital Asset Platform**](https://onchain-atelier.com/products/digital-asset-platform) | Tokenized asset lifecycle management, including issuance, wallet integration, transfer permissions, settlement coordination with existing financial systems, reconciliation, and redemption. |
+| [**Trading Connect**](https://onchain-atelier.com/products/trading-connect) | An integration layer connecting digital asset markets with wallets and existing applications, focusing on market connectivity, comparable quotes, user authorization, execution at external venues, and transaction reporting. |
+| [**Decentralized ID**](https://onchain-atelier.com/products/decentralized-id) | Reusable digital identity and verifiable credentials, trusted verification, and privacy-conscious exchange of evidence for specific identity or eligibility claims. |
+| [**Verifiable Certificates**](https://onchain-atelier.com/products/digital-certificates) | Institutional credential issuance, lifecycle management, correction and withdrawal, and independent verification of authenticity and current status. |
 
-[Explore our solutions](https://onchain-atelier.com/solutions)
+[Explore all product concepts](https://onchain-atelier.com/products)
+
+## Proposed Solutions
+
+Our product concepts address practical organizational and operational challenges across six application areas.
+
+| Solution | Illustrative application |
+| :--- | :--- |
+| [**Digital Asset Finance**](https://onchain-atelier.com/solutions/digital-asset-finance) | Coordinate tokenized asset issuance, ownership rules, transaction controls, and redemption. |
+| [**Payments & Settlement**](https://onchain-atelier.com/solutions/payments-settlement) | Connect payment confirmations, order references, and financial reconciliation while funds remain in the merchant's own wallet. |
+| [**Embedded Trading**](https://onchain-atelier.com/solutions/embedded-trading) | Connect user-authorized trading requests to external execution venues without asset custody by the integration layer. |
+| [**Data Ownership & Privacy**](https://onchain-atelier.com/solutions/data-ownership) | Verify specific claims with user-controlled disclosure and only the necessary evidence, where supported by the credential format. |
+| [**Public Sector Services**](https://onchain-atelier.com/solutions/public-services) | Explore interoperable digital credentials for existing public service portals and administrative processes. |
+| [**Certificate Issuance & Verification**](https://onchain-atelier.com/solutions/certificates) | Connect institutional certificate issuance with authenticity and current-status verification, subject to issuer authority and applicable requirements. |
+
+[Explore all proposed solutions](https://onchain-atelier.com/solutions)
 
 ## Research & Engineering
 
-Our technical focus spans the blockchain infrastructure and application engineering needed to connect digital trust with practical software systems.
+Our research interests span six interconnected technical domains.
 
-| Domain | Engineering focus |
+| Research area | Engineering questions and approaches |
 | :--- | :--- |
-| **Blockchain & Smart Contracts** | Ethereum/EVM, token standards, contract architecture, transaction integrity, and event processing. |
-| **Digital Identity & Privacy** | DIDs, verifiable credentials, cryptographic proofs, selective disclosure, and credential lifecycle management. |
-| **Application Engineering** | Full-stack web applications, desktop software, service APIs, data models, and system integration. |
-| **Security & Reliability** | Authorization, secure architecture, automated testing, operational traceability, and technical validation. |
+| **Blockchain Infrastructure** | Confirmed block and event processing, indexing reliability, duplicate-event detection, chain reorganizations, and recovery from provider failures. |
+| **Smart Contract Engineering** | Token standards, role-based administration, issuance and redemption permissions, exact supply limits, and contract security testing. |
+| **Digital Identity** | Decentralized identifiers (DIDs), verifiable credentials (VCs), issuer trust, signature and holder verification, key rotation, expiry, and credential status. |
+| **Asset Tokenization** | Exact base-unit accounting, token lifecycle models, transfer restrictions, and reconciliation of confirmed on-chain events with issuer records. |
+| **Privacy Technologies** | Data minimization, selective disclosure, zero-knowledge proofs where supported, and privacy risks associated with credential presentations and status checks. |
+| **Payment Infrastructure** | Network and contract identification, exact payment matching, confirmation policies, duplicate fulfillment prevention, and financial reconciliation. |
 
-[Explore our technology](https://onchain-atelier.com/technology)
+Across these domains, we emphasize clear trust boundaries, maintainable software architecture, documented decisions, and validation of failure scenarios.
 
-## Let's Build Together
+[Explore our research areas](https://onchain-atelier.com/technology)
 
-We welcome researchers, experienced software engineers, blockchain specialists, and organizations interested in translating technical ideas into real-world products.
+## Engineering & Research Blog
 
-Whether you are exploring a research initiative, a technical collaboration, or a career opportunity, we would like to hear from you.
+We share technical perspectives, research questions, and design considerations related to our product concepts and the technologies behind them.
 
-| Connect with us | Official channel |
-| :--- | :--- |
-| **Website** | [onchain-atelier.com](https://onchain-atelier.com/) |
-| **Email** | [support@onchain-atelier.com](mailto:support@onchain-atelier.com) |
-| **LinkedIn** | [OnChain Atelier](https://www.linkedin.com/company/onchain-atelier/) |
-| **X** | [@OnchainAtelier](https://x.com/OnchainAtelier) |
-| **Telegram** | [@OnchainAtelierSupport](https://t.me/OnchainAtelierSupport) |
+- [VeriDesk (planned): Designing token-aware access for the partner workforce](https://onchain-atelier.com/blogs/veridesk-engineering-token-aware-partner-access)
+- [What happens when a certificate is revoked?](https://onchain-atelier.com/blogs/when-a-certificate-is-revoked)
+- [Explore the engineering and research blog](https://onchain-atelier.com/blogs)
+
+## Connect with Us
+
+We welcome researchers, software engineers, blockchain specialists, and organizations interested in exploring product requirements, technical approaches, and research collaboration.
+
+[Meet our team](https://onchain-atelier.com/team) · [Visit our website](https://onchain-atelier.com/) · [Get in touch](mailto:support@onchain-atelier.com)
 
 ---
 
